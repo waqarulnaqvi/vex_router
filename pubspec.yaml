@@ -1,0 +1,24 @@
+name: vex_router
+description: >
+  The ultimate Flutter router. Navigation 2.0 done right — no code generation,
+  no GetMaterialApp lock-in, full GetX controller binding support, type-safe
+  routes, deep linking, guards, nested navigation, and a simple API.
+  Zero boilerplate. Zero compromises.
+version: 1.0.0
+homepage: https://github.com/waqarulnaqvi/flutter_responsive_plus
+repository: https://github.com/waqarulnaqvi/flutter_responsive_plus
+issue_tracker: https://github.com/waqarulnaqvi/flutter_responsive_plus/issues
+documentation: https://github.com/waqarulnaqvi/flutter_responsive_plus#readme
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+  flutter_test:
+    sdk: flutter
