@@ -5,10 +5,10 @@ description: >
   routes, deep linking, guards, nested navigation, and a simple API.
   Zero boilerplate. Zero compromises.
 version: 1.0.0
-homepage: https://github.com/waqarulnaqvi/flutter_responsive_plus
-repository: https://github.com/waqarulnaqvi/flutter_responsive_plus
-issue_tracker: https://github.com/waqarulnaqvi/flutter_responsive_plus/issues
-documentation: https://github.com/waqarulnaqvi/flutter_responsive_plus#readme
+homepage: https://github.com/waqarulnaqvi/vex_router
+repository: https://github.com/waqarulnaqvi/vex_router
+issue_tracker: https://github.com/waqarulnaqvi/vex_router/issues
+documentation: https://github.com/waqarulnaqvi/vex_router#readme
 
 environment:
   sdk: ">=3.0.0 <4.0.0"
